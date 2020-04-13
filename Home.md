@@ -1,4 +1,4 @@
-Welcome to the Disable-Yoast-SEO-Redirects wiki!
+Welcome to the Disable Yoast SEO Redirects wiki!
 
 ## Navigation
 - [About this plugin](#about-this-plugin)
