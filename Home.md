@@ -9,7 +9,7 @@ Welcome to the Disable-Yoast-SEO-Redirects wiki!
 
 ## About this plugin
 
-The Disable Yoast SEO Redirects plugin is a WordPress plugin developed by UCF Web Communications, intended for use by anyone that also uses Yoast SEO Premium and does not want/need its redirection manager features.  For instance, sites that already use plugins such as Redirection or Simple 301 Redirects for managing redirects may find Yoast's redirect manager redundant.  Yoast's automatic generation of redirects upon post/term deletion may also be confusing when an alternate redirection tool is already in place.
+The Disable Yoast SEO Redirects plugin is a WordPress plugin developed by UCF Web Communications, intended for use by anyone that also uses Yoast SEO Premium and does not want/need its redirection manager features.  For instance, sites that already use plugins such as Redirection or Simple 301 Redirects for managing redirects may find Yoast's redirect manager redundant.  Yoast's automatic generation of redirects upon post/term deletion may also be confusing when an alternate redirection tool is already in place.  Unfortunately, Yoast does not provide a checkbox or other means in the admin interface to disable these features, so extra code (this plugin) is required to turn these features off.
 
 This plugin has no special frills or added checkboxes--it simply provides the filters documented in this article: https://yoast.com/help/how-to-disable-automatic-redirects.  Just activate the plugin, and Yoast's redirection features will be disabled.
 
